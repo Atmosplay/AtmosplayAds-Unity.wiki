@@ -11,4 +11,4 @@
 - [Interstitial](https://github.com/Atmosplay/AtmosplayAds-Unity/wiki/Interstitial)
 - [Rewarded Video](https://github.com/Atmosplay/AtmosplayAds-Unity/wiki/Rewarded_Video) 
 
-# Debugging(https://github.com/Atmosplay/AtmosplayAds-Unity/wiki/Debugging)
+# [Debugging](https://github.com/Atmosplay/AtmosplayAds-Unity/wiki/Debugging)
