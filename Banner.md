@@ -34,7 +34,7 @@ BannerView bannerView;
     bannerView.OnAdFailedToLoad += HandleBannerAdFailedToLoad;
     bannerView.OnAdClicked += HandleBannerClicked;
   }
-  #region Banner callback handlers
+#region Banner callback handlers
 
     public void HandleBannerAdLoaded(object sender, EventArgs args)
     {
@@ -51,7 +51,7 @@ BannerView bannerView;
         print("===> HandleBannerClicked event received.");
     }
 
-    #endregion
+#endregion
 ```  
 
 ## Request Banner
