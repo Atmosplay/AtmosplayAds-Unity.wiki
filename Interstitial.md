@@ -62,19 +62,19 @@ public class AtmosplayAdsDemoScript : MonoBehaviour
 
 ## Request Interstitial
 
-```
+```c#
 interstitial.LoadAd(AtmosplayAds_AdUnit_ID_Interstitial);
 ```
 
 ## Determine If Interstitial Has Been Loaded
 
-```
+```c#
 interstitial.IsReady(AtmosplayAds_AdUnit_ID_Interstitial)
 ```
 
 ## Present Interstitial
 
-```
+```c#
 if(interstitial.IsReady(AtmosplayAds_AdUnit_ID_Interstitial))
 {
   interstitial.Show(AtmosplayAds_AdUnit_ID_Interstitial);

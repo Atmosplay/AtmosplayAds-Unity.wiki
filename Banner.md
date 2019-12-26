@@ -56,7 +56,7 @@ BannerView bannerView;
 
 ## Request Banner
 
-```
+```c#
 if (bannerView != null)
 {
     bannerView.LoadAd();
@@ -65,7 +65,7 @@ if (bannerView != null)
 
 ## Hide Banner
 
-```
+```c#
 if (bannerView != null)
 {
     bannerView.Hide();
@@ -74,7 +74,7 @@ if (bannerView != null)
 
 ## Show Banner
 
-```
+```c#
 if (bannerView != null)
 {
     bannerView.Show();
@@ -83,7 +83,7 @@ if (bannerView != null)
 
 ## Destroy Banner
 
-```
+```c#
 if (bannerView != null)
 {
     bannerView.Destroy();

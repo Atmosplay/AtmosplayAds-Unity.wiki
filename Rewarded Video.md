@@ -67,19 +67,19 @@ public class AtmosplayAdsDemoScript : MonoBehaviour
 
 ## Request Rewarded Video
 
-```
+```c#
 rewardVideo.LoadAd(AtmosplayAds_AdUnit_ID_Rewarded);
 ```
 
 ## Determine If Rewarded Video Has Been Loaded
 
-```
+```c#
 rewardVideo.IsReady(AtmosplayAds_AdUnit_ID_Rewarded)
 ```
 
 ## Present Rewarded Video
 
-```
+```c#
 if(rewardVideo.IsReady(AtmosplayAds_AdUnit_ID_Rewarded))
 {
   rewardVideo.Show(AtmosplayAds_AdUnit_ID_Rewarded);
