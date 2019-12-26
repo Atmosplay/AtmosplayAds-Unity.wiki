@@ -1,4 +1,4 @@
-## Create an interstitial ad
+## Create an Interstitial Ad
 
 ```c#
 using System;
