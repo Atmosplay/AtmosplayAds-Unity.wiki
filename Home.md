@@ -8,7 +8,7 @@ Integrating the Atmosplay Ads Unity plugin into an app, which you will do here, 
 - To deploy to iOS  
   - Xcode 10 or higher  
   - iOS 8.0 or higher  
-  - [Cocoapods](https://guides.cocoapods.org/using/getting-started.html)  
+  - [CocoaPods](https://guides.cocoapods.org/using/getting-started.html)  
 
 - To deploy to Android  
   - Target Android API level 14 or higher  
