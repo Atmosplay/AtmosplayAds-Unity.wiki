@@ -52,6 +52,7 @@ BannerView bannerView;
     }
 
 #endregion
+}
 ```  
 
 ## Request Banner
