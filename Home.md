@@ -34,7 +34,7 @@ Make sure all of the files are selected and click Import.
 
 <img src='resources/import_custom_package.png'>
 
-## nclude the Atmosplay Ads SDK
+## Include the Atmosplay Ads SDK
 
 The Atmosplay Ads Unity plugin is distributed with the Unity [Play Services Resolver library](https://github.com/googlesamples/unity-jar-resolver). This library is intended for use by any Unity plugin that requires access to Android specific libraries (e.g., AARs) or iOS CocoaPods. It provides Unity plugins the ability to declare dependencies, which are then automatically resolved and copied into your Unity project.
 
