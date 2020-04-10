@@ -1,0 +1,146 @@
+## Create a WindowAd
+The first step toward displaying a window ads is to create a WindowAd object in a C# script attached to a GameObject.  
+
+```c#
+using System;
+using UnityEngine;
+using AtmosplayAds.Api;
+using AtmosplayAds.Common;
+public class AtmosplayWindowAdSceneScript : MonoBehaviour
+{
+#if UNITY_ANDROID
+  const string AtmosplayAds_App_ID_WindowAd = "Your_AtmosplayAds_App_ID_WindowAd_Android";
+  const string AtmosplayAds_AdUnit_ID_WindowAd = "Your_AtmosplayAds_AdUnit_ID_WindowAd_Android";
+#elif UNITY_IOS
+  const string AtmosplayAds_App_ID_WindowAd = "Your_AtmosplayAds_App_ID_WindowAd_iOS";
+  const string AtmosplayAds_AdUnit_ID_WindowAd = "Your_AtmosplayAds_AdUnit_ID_WindowAd_iOS";
+#else
+  const string AtmosplayAds_App_ID_WindowAd = "unexpected_platform";
+  const string AtmosplayAds_AdUnit_ID_WindowAd = "unexpected_platform";
+#endif
+
+  WindowAd windowAd;
+
+  void Start() 
+  {
+    AdOptions adOptions = new AdOptionsBuilder()
+      .SetChannelId("")
+      .build();
+
+    //After creating the WindowAd object, the SDK will start requesting ads
+     windowAd = new WindowAd(AtmosplayAds_App_ID_WindowAd, AtmosplayAds_AdUnit_ID_WindowAd, gameObject, adOptions);
+        windowAd.OnAdLoaded += HandleWindowAdLoaded;
+        windowAd.OnAdFailedToLoad += HandleWindowAdFailedToLoad;
+        windowAd.OnAdStarted += HandleWindowAdStart;
+        windowAd.OnAdClicked += HandleWindowAdClicked;
+        windowAd.OnAdFinished += HandleWindowAdFinished;
+        windowAd.OnAdClosed += HandleWindowAdClosed;
+  }
+
+#region WindowAd callback handlers
+public void HandleWindowAdLoaded(object sender, EventArgs args)
+{
+    print("atmosplay---HandleWindowAdLoaded");
+}
+
+public void HandleWindowAdFailedToLoad(object sender, AdFailedEventArgs args)
+{
+    print("atmosplay---HandleWindowAdFailedToLoad:" + args.Message);
+}
+
+public void HandleWindowAdStart(object sender, EventArgs args)
+{
+    print("atmosplay---HandleWindowAdStart");
+}
+
+public void HandleWindowAdClicked(object sender, EventArgs args)
+{
+    print("atmosplay---HandleWindowAdClicked");
+}
+
+
+public void HandleWindowAdFinished(object sender, EventArgs args)
+{
+    print("atmosplay---HandleWindowAdFinished");
+}
+
+
+public void HandleWindowAdClosed(object sender, EventArgs args)
+{
+    print("atmosplay---HandleWindowAdClosed");
+}
+#endregion
+}
+```  
+
+### Determine If WindowAd Has Been Loaded
+
+```c#
+if (windowAd != null)
+{
+windowAd.IsReady()
+}
+```
+
+### Set the position and width of the WindowAd display
+
+First please create a windowAdview GameObjet at the position where you need to display the window ads in the game：
+<img src='resources/windowAdview.png'>  
+
+```c#
+if (windowAd != null)
+{
+  windowAd.SetPointAndWidth(windowAdview.transform);
+}
+```
+
+
+### Show WindowAd
+
+```c#
+if (windowAd != null)
+{
+if(windowAd.IsReady())
+{
+  windowAd.Show();
+}
+}
+```
+
+### Update WindowAd position and Size
+
+```c#
+  //If you want to update the position and size of the window ads, please update the position and size of the windowAdview GameObject in the game first, then use the following interface to update the window ads to the new position
+if (windowAd != null)
+{
+  windowAd.UpdatePointAndWidth(windowAdview.transform);
+}
+```
+
+## Hide WindowAd
+
+```c#
+if (windowAd != null)
+{
+    windowAd.Hide();
+}
+```
+
+### ShowAgainAfterHiding WindowAd
+
+```c#
+if (windowAd != null)
+{
+    windowAd.ShowAgainAfterHiding();
+}
+```
+
+## Destroy WindowAd
+
+```c#
+if (windowAd != null)
+{
+    windowAd.Destroy();
+    windowAd = null;
+}
+```

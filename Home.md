@@ -21,7 +21,7 @@ The Atmosplay Ads Unity plugin enables Unity developers to easily serve Atmospla
 
 Use the links below to download the Unity package for the plugin or to take a look at its code on GitHub.  
 
-[Download the Plugin](https://github.com/Atmosplay/AtmosplayAds-Unity/releases/download/3.0.0/AtmosplayAds.unitypackage)    
+[Download the Plugin](https://github.com/Atmosplay/AtmosplayAds-Unity/releases/download/3.1.0/AtmosplayAds.unitypackage)    
 [View Source Code](https://github.com/Atmosplay/AtmosplayAds-Unity)  
 
 ### Import the Atmosplay Ads Unity plugin  
@@ -51,6 +51,18 @@ After building, open xcworkspace project.
 ### Deploy to Android 
 
 In the Unity editor, select Assets > Play Services Resolver > Android Resolver > Force Resolve. The Unity Play Services Resolver library will copy the declared dependencies into the Assets/Plugins/Android directory of your Unity app.  
+
+### Add the MSA SDK to your app
+
+To enable the Atmosplay SDK can to read OAID values using the MSA SDK, copy the MSA SDK (AAR file) to the Assets/Plugins/Android directory of your project and set the dependency. You also need to copy the supplierconfig.json to the Assets/Plugins/Android/assets directory of your project.
+
+> You can find the MSA SDK and detailed instructions [here.](http://www.msa-alliance.cn/col.jsp?id=120)
+
+<div style="background-color:rgb(228,244,253);padding:10px;">
+<span style="color:rgb(62,113,167);">
+<b>Important：</b>Required for China-Mainland Traffic app. If you do n’t add it will affect the advertising revenue, Googleplay can not add it.
+</span>
+</div>
 
 <img src='resources/force_resolve.png'>
 
