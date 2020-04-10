@@ -51,6 +51,7 @@ After building, open xcworkspace project.
 ### Deploy to Android 
 
 In the Unity editor, select Assets > Play Services Resolver > Android Resolver > Force Resolve. The Unity Play Services Resolver library will copy the declared dependencies into the Assets/Plugins/Android directory of your Unity app.  
+<img src='resources/force_resolve.png'>
 
 ### Add the MSA SDK to your app
 
@@ -64,5 +65,4 @@ To enable the Atmosplay SDK can to read OAID values using the MSA SDK, copy the 
 </span>
 </div>
 
-<img src='resources/force_resolve.png'>
 
