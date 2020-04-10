@@ -87,7 +87,8 @@ floatAd.IsReady(AtmosplayAds_AdUnit_ID_FloatAd)
 ### Set the position and width of the float display
 
 First please create a floatAdView GameObjet at the position where you need to display the floatAd in the game：
-<img src='resources/floatAdView.png'>  
+
+<img src='resources/floatAdview.png'>  
 
 ```c#
 if (floatAd != null)
