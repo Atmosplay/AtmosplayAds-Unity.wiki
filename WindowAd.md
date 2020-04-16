@@ -35,6 +35,7 @@ public class AtmosplayWindowAdSceneScript : MonoBehaviour
         windowAd.OnAdClicked += HandleWindowAdClicked;
         windowAd.OnAdFinished += HandleWindowAdFinished;
         windowAd.OnAdClosed += HandleWindowAdClosed;
+        windowAd.OnAdFailToShow += HandleWindowAdFailToShow;
   }
 
 #region WindowAd callback handlers
@@ -69,6 +70,11 @@ public void HandleWindowAdClosed(object sender, EventArgs args)
 {
     print("atmosplay---HandleWindowAdClosed");
 }
+
+public void HandleWindowAdFailToShow(object sender, EventArgs args)
+{
+    print("atmosplay---HandleWindowAdFailToShow");
+}
 #endregion
 }
 ```  
@@ -94,6 +100,16 @@ if (windowAd != null)
 }
 ```
 
+### Set angle for windowAd
+warnings:
+1. only iOS support
+2. please call this method before show windowAd
+```c#
+if (windowAd != null)
+{
+  windowAd.SetAngle(angle);
+}
+```
 
 ### Show WindowAd
 
