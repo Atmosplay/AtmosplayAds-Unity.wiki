@@ -86,7 +86,7 @@ floatAd.IsReady(AtmosplayAds_AdUnit_ID_FloatAd)
 
 ### Set the position and width of the float display
 
-First please create a floatAdView GameObjet at the position where you need to display the floatAd in the game：
+Please create a floatAdView GameObjet at the position where you need to display the floatAd in the game before call the `show()` method：
 
 <img src='resources/floatAdview.png'>  
 
@@ -99,6 +99,12 @@ if (floatAd != null)
 
 
 ### Show FloatAd
+This method add the float ad to your screen.
+
+warning:
+1. if you want to update the position, call the `UpdatePointAndWidth()` please.
+2. if you want to show again after hiding, call the `ShowAgainAfterHiding()` please.
+
 
 ```c#
 if (floatAd != null)
@@ -121,6 +127,8 @@ if (floatAd != null)
 ```
 
 ## Hide FloatAd
+Make the floatAd's hidden value to Yes.
+Then the user can't see the ad in screen.
 
 ```c#
 if (floatAd != null)
@@ -130,6 +138,8 @@ if (floatAd != null)
 ```
 
 ### ShowAgainAfterHiding FloatAd
+Make the floatAd's hidden value to No.
+Then the user will see the ad again.
 
 ```c#
 if (floatAd != null)

@@ -71,6 +71,10 @@ public void HandleWindowAdClosed(object sender, EventArgs args)
     print("atmosplay---HandleWindowAdClosed");
 }
 
+// warning:
+// if you receive this delegate, call `Destroy()` first.
+// then rebuild the window ad object by `new WindowAd()`
+// and when you receive the `HandleWindowAdLoaded()` delegate, show ad at appropriate time.
 public void HandleWindowAdFailToShow(object sender, EventArgs args)
 {
     print("atmosplay---HandleWindowAdFailToShow");
@@ -112,6 +116,11 @@ if (windowAd != null)
 ```
 
 ### Show WindowAd
+This method add the window ad to your screen.
+
+warning:
+1. if you want to update the position, call the `UpdatePointAndWidth()` please.
+2. if you want to show again after hiding, call the `ShowAgainAfterHiding()` please.
 
 ```c#
 if (windowAd != null)
@@ -134,6 +143,8 @@ if (windowAd != null)
 ```
 
 ## Hide WindowAd
+Make the windowAd's hidden value to Yes.
+Then the user can't see the ad in screen.
 
 ```c#
 if (windowAd != null)
@@ -143,6 +154,8 @@ if (windowAd != null)
 ```
 
 ### ShowAgainAfterHiding WindowAd
+Make the windowAd's hidden value to No.
+Then the user will see the ad again.
 
 ```c#
 if (windowAd != null)
