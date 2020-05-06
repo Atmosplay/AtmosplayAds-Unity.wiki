@@ -116,11 +116,12 @@ if (windowAd != null)
 ```
 
 ### Show WindowAd
-This method add the window ad to your screen.
+Call this method to place the window ad on the screen.
 
-warning:
-1. if you want to update the position, call the `UpdatePointAndWidth()` please.
-2. if you want to show again after hiding, call the `ShowAgainAfterHiding()` please.
+Warning:
+1. This method is called for the first time after initialization.
+2. If you want to update the position, call the `UpdatePointAndWidth()` please.
+3. If you want to show again after hiding, call the `ShowAgainAfterHiding()` please.
 
 ```c#
 if (windowAd != null)
