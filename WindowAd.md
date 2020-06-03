@@ -92,76 +92,32 @@ windowAd.IsReady()
 }
 ```
 
-### Set the position and width of the WindowAd display
-
+### Show WindowAd
 First please create a windowAdview GameObjet at the position where you need to display the window ads in the game：
 <img src='resources/windowAdview.png'>  
 
-```c#
-if (windowAd != null)
-{
-  windowAd.SetPointAndWidth(windowAdview.transform);
-}
-```
-
-### Set angle for windowAd
-warnings:
-1. only iOS support
-2. please call this method before show windowAd
-```c#
-if (windowAd != null)
-{
-  windowAd.SetAngle(angle);
-}
-```
-
-### Show WindowAd
 Call this method to place the window ad on the screen.
 
-Warning:
-1. This method is called for the first time after initialization.
-2. If you want to update the position, call the `UpdatePointAndWidth()` please.
-3. If you want to show again after hiding, call the `ShowAgainAfterHiding()` please.
+It will auto load the next ad.
 
 ```c#
 if (windowAd != null)
 {
 if(windowAd.IsReady())
 {
-  windowAd.Show();
+  // 1. The transform of GameObject you create.
+  // 2. The angle you want to show.(only iOS support)
+  windowAd.Show(windowAdView.transform, angleNumber);
 }
 }
 ```
 
-### Update WindowAd position and Size
-
-```c#
-  //If you want to update the position and size of the window ads, please update the position and size of the windowAdview GameObject in the game first, then use the following interface to update the window ads to the new position
-if (windowAd != null)
-{
-  windowAd.UpdatePointAndWidth(windowAdview.transform);
-}
-```
-
-## Hide WindowAd
-Make the windowAd's hidden value to Yes.
-Then the user can't see the ad in screen.
+## Close WindowAd
 
 ```c#
 if (windowAd != null)
 {
-    windowAd.Hide();
-}
-```
-
-### ShowAgainAfterHiding WindowAd
-Make the windowAd's hidden value to No.
-Then the user will see the ad again.
-
-```c#
-if (windowAd != null)
-{
-    windowAd.ShowAgainAfterHiding();
+    windowAd.Close();
 }
 ```
 
