@@ -71,10 +71,6 @@ public void HandleWindowAdClosed(object sender, EventArgs args)
     print("atmosplay---HandleWindowAdClosed");
 }
 
-// warning:
-// if you receive this delegate, call `Destroy()` first.
-// then rebuild the window ad object by `new WindowAd()`
-// and when you receive the `HandleWindowAdLoaded()` delegate, show ad at appropriate time.
 public void HandleWindowAdFailToShow(object sender, EventArgs args)
 {
     print("atmosplay---HandleWindowAdFailToShow");
