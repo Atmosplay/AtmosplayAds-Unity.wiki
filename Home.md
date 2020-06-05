@@ -21,7 +21,7 @@ The Atmosplay Ads Unity plugin enables Unity developers to easily serve Atmospla
 
 Use the links below to download the Unity package for the plugin or to take a look at its code on GitHub.  
 
-[Download the Plugin](https://github.com/Atmosplay/AtmosplayAds-Unity/releases/download/3.1.0/AtmosplayAds.unitypackage)    
+[Download the Plugin](https://github.com/Atmosplay/AtmosplayAds-Unity/releases/download/3.2.1/AtmosplayAds_3.2.1.unitypackage)    
 [View Source Code](https://github.com/Atmosplay/AtmosplayAds-Unity)  
 
 ### Import the Atmosplay Ads Unity plugin  
